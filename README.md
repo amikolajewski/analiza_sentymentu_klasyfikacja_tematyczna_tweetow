@@ -14,7 +14,7 @@ System składa się z dwóch głównych części:
 1. Sklonuj repozytorium:
    ```bash
    git clone https://github.com/amikolajewski/analiza_sentymentu_klasyfikacja_tematyczna_tweetow
-   cd Adam_Mikołajewski_praca_inżynierska
+   cd analiza_sentymentu_klasyfikacja_tematyczna_tweetow
    ```
 
 2. Utwórz środowisko wirtualne (wymagany Python 3.12):
