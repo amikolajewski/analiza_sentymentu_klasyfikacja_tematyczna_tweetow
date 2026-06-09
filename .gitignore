@@ -1,0 +1,49 @@
+# === Środowiska wirtualne ===
+.venv/
+.venv312/
+venv/
+env/
+
+# === Duże foldery ===
+data/
+models/
+results/
+
+# === PyCharm ===
+.idea/
+*.iml
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.pkl
+*.joblib
+
+# === Streamlit ===
+.streamlit/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Inne ===
+.DS_Store
+.env
+.env.local
