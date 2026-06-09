@@ -13,7 +13,7 @@ System składa się z dwóch głównych części:
 
 1. Sklonuj repozytorium:
    ```bash
-   git clone <adres-repozytorium>
+   git clone https://github.com/amikolajewski/analiza_sentymentu_klasyfikacja_tematyczna_tweetow
    cd Adam_Mikołajewski_praca_inżynierska
    ```
 
